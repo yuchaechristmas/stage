@@ -1,5 +1,5 @@
 {
-  "name": "Idol Stage Recommender",
-  "description": "Discover legendary K-pop idol fancams and stage performances with AI-powered recommendations.",
+  "name": "MoodIdol",
+  "description": "기분에 맞는 아이돌 음악을 추천해주는 간단한 어플",
   "requestFramePermissions": []
 }
